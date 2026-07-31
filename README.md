@@ -32,7 +32,7 @@ alt="Coding" />
 - ⚡ Building fast, scalable, and user-centric applications
 - 🌱 Learning System Design & Backend Architecture
 - 💬 JavaScript • React.js • Node.js • Express.js
-- 📫 **[niteshpandey3378@gmail.com](mailto:lexarcoder@gmail.com)**
+- 📫 **[lexarcoder@gmail.com](mailto:lexarcoder@gmail.com)**
 
 <br/>
 
